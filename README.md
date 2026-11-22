@@ -22,6 +22,9 @@
 
 ## Competitive Programming
 
+My handle: [https://codeforces.com/profile/Amonik](Amonik)
+
+
 ## Contacts
 <!--
 **Am0nik/Am0nik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
