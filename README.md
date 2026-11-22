@@ -22,7 +22,7 @@
 
 ## Competitive Programming
 
-My handle: [https://codeforces.com/profile/Amonik](Amonik)
+My handle: [Amonik](https://codeforces.com/profile/Amonik)
 
 
 ## Contacts
