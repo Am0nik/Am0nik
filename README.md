@@ -18,11 +18,13 @@
 
 ## Projects
 ### [EcoPulp](http://ecopulp.kz)
-B2B website for a manufacturer of cellulose from annual plants (located in SEZ "Qyzyljar", Kazakhstan). 
+B2B website for a cellulose manufacturer (located in SEZ "Qyzyljar", Kazakhstan).
+**Role:** Backend Developer & Deployment
 
-- Multilingual support (RU, EN, KZ)
-- Forms for requesting product samples and technical specs
-- Dynamic content and specifications table managed via admin panel
+- **Backend Architecture:** Built the entire server-side from scratch using Python and Django.
+- **Frontend Integration:** Adapted and customized the provided HTML/CSS/JS templates and integrated them with Django templates.
+- **Key Features:** Implemented multilingual support (RU, EN, KZ), request forms for product samples/technical specs, and dynamic content management via the Django Admin panel.
+- **Deployment:** Configured the server environment and deployed the project to production.
 
 **Stack:** Python, Django, HTML5, CSS3, JavaScript
 
