@@ -17,6 +17,12 @@
 ## Experience
 
 ## Projects
+### Network Parser
+QNet is a network traffic analyzer written in C++. The project is designed to capture, parse, and inspect network packets, providing a practical way to explore network protocols and understand how data travels across networks.
+
+https://github.com/Am0nik/QNet.git
+
+
 
 ## Skills
 
